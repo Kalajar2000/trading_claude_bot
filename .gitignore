@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+develop-eggs/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+wheels/
+var/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+.env.local
+.env.*.local
+
+# Secrets / API keys / config (NEVER commit these)
+*.key
+*.pem
+*.p12
+secrets/
+config/local.yaml
+config/local.toml
+config/secrets.yaml
+.api_keys
+keys/
+credentials/
+*.credentials
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Trading-specific runtime artifacts
+data/raw/
+data/cache/
+data/historical/
+data/live/
+logs/
+*.log
+backtest_results/
+model_checkpoints/
+checkpoints/
+trades.db
+trades.sqlite
+trades.sqlite3
+state/
+runtime/
+artifacts/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Claude Code internals
+.claude/sessions/
+.claude/cache/
+.claude/local/
+
+# Coverage / test
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
